@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Raksha Bandhan ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         LOADER
+    ========================== -->
+
+    <div id="loader">
+
+        <div class="loader-heart">❤️</div>
+
+        <h2>Preparing Your Surprise...</h2>
+
+    </div>
+
+
+
+    <!-- Floating Effects -->
+
+    <div class="hearts"></div>
+
+    <div class="sparkles"></div>
+
+
+
+    <!-- =========================
+         MUSIC
+    ========================== -->
+
+    <audio id="bgMusic" loop>
+    <source src="assets/music/song.mp3" type="audio/mpeg">
+</audio>
+    <button id="musicBtn">▶ Music</button>
+
+
+
+    <!-- =========================
+         WELCOME
+    ========================== -->
+
+    <!-- Premium Intro Screen -->
+
+<section class="cover fade"
+    style="background-image:url('assets/images/cover.jpg');">
+
+    <div class="intro-overlay">
+
+        <h3>For My Dearest Brother</h3>
+
+        <!-- Change this to your brother's name -->
+        <h1 id="introName">Shiva ❤️</h1>
+
+        <p>
+            I made something special just for you...
+        </p>
+
+        <button class="btn" id="startExperience">
+
+            Touch to Begin ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================
+         SLIDESHOW
+    ========================== -->
+
+    <section id="gallery" class="fade">
+
+        <h2 class="section-title">
+            Our Beautiful Memories 📸
+        </h2>
+
+        <div class="slideshow">
+
+            <div class="slide-container">
+
+                <img id="slideImage"
+                    src="assets/images/1.jpg">
+
+            </div>
+
+            <div class="slide-buttons">
+
+                <button class="btn" id="prevBtn">
+
+                    Previous
+
+                </button>
+
+                <button class="btn" id="nextBtn">
+
+                    Next
+
+                </button>
+
+            </div>
+
+            <div id="counter">
+
+                1/16
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="fade" id="memoryBook">
+
+    <h2 class="section-title">
+        Our Memory Album 📖
+    </h2>
+
+    <div class="memory-book">
+
+        <div class="memory-card">
+            <img src="assets/images/1.jpg" alt="">
+            <h3>Our First Memory ❤️</h3>
+        </div>
+
+        <div class="memory-card">
+            <img src="assets/images/5.jpg" alt="">
+            <h3>Smiles Together 😊</h3>
+        </div>
+
+        <div class="memory-card">
+            <img src="assets/images/9.jpg" alt="">
+            <h3>Best Moments 🌸</h3>
+        </div>
+
+        <div class="memory-card">
+            <img src="assets/images/13.jpg" alt="">
+            <h3>Forever Family 💖</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- =========================
+         LETTER
+    ========================== -->
+
+    <section class="fade">
+
+    <h2 class="section-title">
+
+        A Letter Just For You 💌
+
+    </h2>
+
+    <div class="envelope-container">
+
+        <div id="envelope">
+
+            <div class="flap"></div>
+
+            <div class="body"></div>
+
+        </div>
+
+        <button class="btn" id="openLetter">
+
+            Open My Letter ❤️
+
+        </button>
+
+    </div>
+
+    <div class="letter" id="letterCard">
+
+        <p id="letterText"></p>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================
+         REASONS
+    ========================== -->
+
+    <section class="fade">
+
+        <h2 class="section-title">
+
+            Why You're The Best Brother ❤️
+
+        </h2>
+
+        <div class="reason-grid">
+
+            <div class="reason">
+
+                <h3>🛡 Protector</h3>
+
+                <p>
+                    You always protect me.
+                </p>
+
+            </div>
+
+            <div class="reason">
+
+                <h3>😂 My Best Friend</h3>
+
+                <p>
+                    Every memory becomes beautiful with you.
+                </p>
+
+            </div>
+
+            <div class="reason">
+
+                <h3>🤗 Biggest Support</h3>
+
+                <p>
+                    You never let me feel alone.
+                </p>
+
+            </div>
+
+            <div class="reason">
+
+                <h3>❤️ Forever Family</h3>
+
+                <p>
+                    Nothing can replace you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         TIMELINE
+    ========================== -->
+
+    <section class="fade">
+
+        <h2 class="section-title">
+
+            Our Journey Together 🕰
+
+        </h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                👶 Childhood memories
+
+            </div>
+
+            <div class="timeline-item">
+
+                🎒 School adventures
+
+            </div>
+
+            <div class="timeline-item">
+
+                📷 Countless selfies
+
+            </div>
+
+            <div class="timeline-item">
+
+                🎉 Festivals together
+
+            </div>
+
+            <div class="timeline-item">
+
+                💝 Today's Raksha Bandhan
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         RAKHI
+    ========================== -->
+
+    <section class="fade">
+
+        <h2 class="section-title">
+
+            Tie the Rakhi 🎀
+
+        </h2>
+
+        <div class="arm">
+
+            <div id="rakhi"></div>
+
+        </div>
+
+        <br>
+
+        <center>
+
+            <button class="btn"
+                id="tieRakhi">
+
+                Tie Rakhi
+
+            </button>
+
+        </center>
+
+    </section>
+
+
+
+    <!-- =========================
+         GIFT
+    ========================== -->
+
+    <section class="fade">
+
+        <h2 class="section-title">
+
+            One Last Surprise 🎁
+
+        </h2>
+
+        <center>
+
+            <img
+                src="assets/images/gift.png"
+                id="giftBox">
+
+            <div id="giftMessage">
+
+                ❤️ You Are My Forever Hero ❤️
+
+            </div>
+
+        </center>
+
+    </section>
+
+
+
+    <!-- =========================
+         FINAL
+    ========================== -->
+
+    <section class="fade">
+
+        <center>
+
+            <button
+                class="btn"
+                id="finishBtn">
+
+                Finish Surprise ❤️
+
+            </button>
+
+        </center>
+
+    </section>
+
+
+
+    <div id="finalScreen">
+
+        <h1>
+
+            Happy Raksha Bandhan ❤️
+
+        </h1>
+
+        <h2>
+
+            Thank You For Being The Best Brother
+
+        </h2>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
